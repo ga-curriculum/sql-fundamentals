@@ -24,6 +24,12 @@ By the end of this lesson, you will be able to:
 Before we can practice SQL operations, we need to populate our database with sample data. Seeding involves inserting
 initial data that provides a foundation for testing and development. When seeding relational databases, it's crucial to
 insert data in the correct order to respect foreign key dependencies.
+```mermaid
+flowchart TD
+  A[users] --> B[profiles]
+  A --> C[recipe_categories]
+  C --> D[recipes]
+```
 
 **Step 1: Insert 10 Users**
 
@@ -184,6 +190,14 @@ SELECT 'Data seeding completed successfully!' as status;
 Now that we have seeded data in our database, we can practice the four fundamental database operations: Create, Read,
 Update, and Delete. These operations form the foundation of database interactions.
 
+```mermaid
+graph LR
+  C[Create] --> T[Table]
+  R[Read] --> T
+  U[Update] --> T
+  D[Delete] --> T
+```
+
 **CREATE - Inserting New Data**
 
 Let's add some new records to our existing data:
@@ -287,6 +301,12 @@ SELECT COUNT(*) as remaining_recipes FROM recipes;
 ### Filtering and Querying Data
 
 Now that we have our seeded data, let's explore various filtering and querying techniques to find specific information.
+
+```mermaid
+graph TD
+    Q[Query] -->|WHERE| F[Filter]
+    Q -->|LIKE, IN, BETWEEN, NULL| A[Advanced Filtering]
+```
 
 **Basic Comparison Operators**
 
@@ -443,6 +463,15 @@ LIMIT 3 OFFSET 3;
 ### Data Type Constraints and Validation
 
 Now let's explore how PostgreSQL enforces data integrity through various constraints using our existing data.
+
+```mermaid
+graph TD
+    T[Table] -- PK --> PK[Primary Key]
+    T -- FK --> FK[Foreign Key]
+    T -- Unique --> U[UNIQUE]
+    T -- Check --> C[CHECK]
+    T -- Not Null --> NN[NOT NULL]
+```
 
 **Testing Primary Key Constraints**
 
