@@ -11,7 +11,7 @@ By the end of this lesson, you will be able to:
 
 ## Table of Contents
 
-1. [Seeding the Recipe Database](#seeding-the-recipe-database)
+1. [Seeding the Recipe Database](#seeding-the-recipe-database-25-minutes)
 2. [CRUD Operations](#crud-operations)
 3. [Filtering and Querying Data](#filtering-and-querying-data)
 4. [Data Type Constraints and Validation](#data-type-constraints-and-validation)
