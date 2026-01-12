@@ -15,7 +15,7 @@ By the end of this lesson, you will be able to:
 2. [CRUD Operations](#crud-operations-25-minutes)
 3. [Filtering and Querying Data](#filtering-and-querying-data-25-minutes)
 4. [Data Type Constraints and Validation](#data-type-constraints-and-validation-25-minutes)
-5. [Summary](#summary)
+5. [Summary](#summary-10-minutes)
 
 ---
 
