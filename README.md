@@ -19,7 +19,7 @@ By the end of this lesson, you will be able to:
 
 ---
 
-### Seeding the Recipe Database
+### Seeding the Recipe Database (25 minutes)
 
 Before we can practice SQL operations, we need to populate our database with sample data. Seeding involves inserting
 initial data that provides a foundation for testing and development. When seeding relational databases, it's crucial to
@@ -185,7 +185,7 @@ SELECT 'Data seeding completed successfully!' as status;
 
 ---
 
-### CRUD Operations
+### CRUD Operations (25 minutes)
 
 Now that we have seeded data in our database, we can practice the four fundamental database operations: Create, Read,
 Update, and Delete. These operations form the foundation of database interactions.
@@ -298,7 +298,7 @@ SELECT COUNT(*) as remaining_recipes FROM recipes;
 
 ---
 
-### Filtering and Querying Data
+### Filtering and Querying Data (25 minutes)
 
 Now that we have our seeded data, let's explore various filtering and querying techniques to find specific information.
 
@@ -460,7 +460,7 @@ LIMIT 3 OFFSET 3;
 
 ---
 
-### Data Type Constraints and Validation
+### Data Type Constraints and Validation (25 minutes)
 
 Now let's explore how PostgreSQL enforces data integrity through various constraints using our existing data.
 
@@ -660,7 +660,7 @@ WHERE table_schema = 'public'
 ORDER BY table_name, column_name;
 ```
 
-## Summary
+## Summary (10 minutes)
 
 This lesson provided a hands-on approach to SQL fundamentals by first seeding our recipe database with comprehensive
 test data, then using that data to practice essential database operations.
